@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #555;
+}
+
+/* Header */
+header {
+  background: #C8A2C8; /* soft purple */
+  color: white;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #F8C8DC; /* soft pink aksen */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(135deg, #E6E6FA, #C8A2C8); /* lilac ke soft purple */
+}
+
+.profile-pic {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #F8C8DC; /* pink border */
+}
+
+/* Section umum */
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #C8A2C8;
+}
+
+h3 {
+  color: #F8C8DC;
+}
+
+/* Tabel pengalaman */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #C8A2C8;
+  color: white;
+}
+
+td {
+  padding: 10px;
+  text-align: left;
+}
+
+/* Gallery dokumentasi */
+.gallery {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.gallery img {
+  width: 30%;
+  border-radius: 5px;
+  border: 3px solid #F8C8DC;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #C8A2C8;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+  .gallery {
+    flex-direction: column;
+  }
+  .gallery img {
+    width: 100%;
+  }
+}
